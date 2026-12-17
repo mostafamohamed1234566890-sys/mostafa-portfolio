@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mostafa Mohamed · Portfolio</title>
+<link rel="artifact-thumbnail" href="thumb.jpg">
+<meta name="claude:search" content="A dark, cinematic personal portfolio website for a senior social media and content specialist in Abu Dhabi real estate. Visitors watch over a hundred reels, AI films, event coverage and designs inside the page, filtered by category, alongside career history, skills and results. Also called a creative portfolio, showreel site or online CV.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0b0b0c;--panel:#141416;--line:#26262a;--ink:#f2eee8;--mute:#a19c94;--acc:#ff5b36;--acc2:#ffd9cf;--w:1240px}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:Archivo,sans-serif;font-stretch:118%;line-height:1.05;margin:0;letter-spacing:-.01em}
+h2{font-size:clamp(32px,5vw,52px);font-weight:800}
+a{color:inherit}
+.wrap{max-width:var(--w);margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+section{padding:clamp(64px,9vw,120px) 0;border-top:1px solid var(--line)}
+.lead{color:var(--mute);max-width:62ch;font-size:17px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;font-weight:600;text-decoration:none;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer;font:600 15px Inter,sans-serif}
+.btn.pri{background:var(--acc);border-color:var(--acc);color:#140703}
+.btn:focus-visible,button:focus-visible,a:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:20;background:rgba(11,11,12,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:20px;height:64px}
+.logo{font:900 20px Archivo,sans-serif;font-stretch:125%;text-decoration:none}
+.logo b{color:var(--acc)}
+nav .links{display:flex;gap:22px;margin-left:auto;font-size:14px;color:var(--mute)}
+nav .links a{text-decoration:none}nav .links a:hover{color:var(--ink)}
+nav .btn{min-height:40px;padding:0 16px;font-size:14px}
+@media(max-width:760px){nav .links{display:none}nav .btn{margin-left:auto}}
+</style>
+<nav><div class="wrap"><a class="logo" href="#top">M<b>.</b>M</a>
+<div class="links"><a href="#about">About</a><a href="#experience">Experience</a><a href="#work">Work</a><a href="#personal">Personal brand</a><a href="#contact">Contact</a></div>
+<a class="btn pri" href="#contact">Let’s talk</a></div></nav>
+
+<style>
+#top{position:relative;overflow:hidden;border:0;padding:0}
+.hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:24px;align-items:end;min-height:min(80vh,760px);padding-top:24px}
+.hero .txt{padding-bottom:64px}
+.kick{color:var(--acc2);font-weight:500;font-size:15px;margin-bottom:22px;display:flex;gap:10px;align-items:center}
+.kick i{width:8px;height:8px;border-radius:50%;background:var(--acc);display:inline-block;box-shadow:0 0 0 6px rgba(255,91,54,.18)}
+.hero h1{font-size:clamp(52px,9.5vw,128px);font-weight:900;font-stretch:125%;line-height:.92;letter-spacing:-.025em}
+.hero h1 span{display:block;color:transparent;-webkit-text-stroke:1.5px var(--ink)}
+.hero .role{font:700 clamp(19px,2.2vw,26px)/1.25 Archivo,sans-serif;font-stretch:110%;margin:26px 0 14px}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.portrait{position:relative;align-self:stretch;display:flex;align-items:flex-end;justify-content:center}
+.portrait::before{content:"";position:absolute;left:8%;right:-30%;bottom:0;top:14%;background:var(--acc);border-radius:48% 48% 0 0}
+.portrait img{position:relative;width:min(100%,520px);height:auto;display:block}
+.figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--bg);position:relative}
+.figs div{padding:26px clamp(12px,2vw,28px);border-left:1px solid var(--line)}
+.figs div:first-child{border-left:0}
+.figs b{display:block;font:800 clamp(30px,4vw,48px)/1 Archivo,sans-serif;font-stretch:115%}
+.figs b em{font-style:normal;color:var(--acc)}
+.figs span{color:var(--mute);font-size:14px;display:block;margin-top:8px}
+@media(max-width:860px){.hero{grid-template-columns:1fr}.hero .txt{padding-bottom:0}.portrait{max-height:520px}.portrait img{width:min(78%,420px)}.figs{grid-template-columns:repeat(2,minmax(0,1fr))}.figs div:nth-child(3){border-left:0}.figs div:nth-child(n+3){border-top:1px solid var(--line)}}
+</style>
+<section id="top"><div class="wrap hero">
+<div class="txt">
+<div class="kick"><i></i>Based in Abu Dhabi, UAE</div>
+<h1>Mostafa<span>Mohamed</span></h1>
+<p class="role">Senior Social Media &amp; Content Specialist</p>
+<p class="lead">Eight years turning real-estate briefs into content people stop for. I write the idea, script the hook, direct the shoot, film on my phone when speed matters, and edit it the same day.</p>
+<div class="cta"><a class="btn pri" href="#work">Watch my work</a><a class="btn" href="#contact">Contact me</a></div>
+</div>
+<div class="portrait"><img src="img/me.webp" alt="Mostafa Mohamed" width="760" height="1018"></div>
+</div>
+<div class="figs wrap" style="padding:0">
+<div><b>8<em>+</em></b><span>years in marketing, 4 in Abu Dhabi real estate</span></div>
+<div><b>2.68<em>M</em></b><span>views on a single reel I created</span></div>
+<div><b>652<em>K</em></b><span>views on PSI Instagram in 30 days</span></div>
+<div><b>33<em>K</em></b><span>followers on the PSI Instagram I run</span></div>
+</div>
+</section>
+
+<style>
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(28px,6vw,80px)}
+.about p{font-size:clamp(18px,1.8vw,21px);line-height:1.55;margin:0 0 18px}
+.about p.m{color:var(--mute);font-size:16px}
+.plat{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:26px}
+.plat div{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px}
+.plat b{font:800 18px Archivo,sans-serif;font-stretch:112%}
+.plat span{display:block;color:var(--mute);font-size:14px;margin-top:6px}
+@media(max-width:860px){.about{grid-template-columns:1fr}}
+</style>
+<section id="about"><div class="wrap about">
+<h2>About me</h2>
+<div>
+<p>I’m a Senior Content Creator with a degree in Public Relations &amp; Advertising from Ain Shams University and eight years in marketing: four agency years in Cairo and four in Abu Dhabi real estate.</p>
+<p class="m">At Property Shop Investment (PSI) I own the content from first idea to final approval: concept, script, shooting direction with the videographer (angles, lighting, performance), review, and sign-off before it reaches the Marketing Manager. Before that, at Don Rite Real Estate, I was the whole marketing team: I shot, edited, wrote and designed everything myself.</p>
+<div class="plat">
+<div><b>Instagram</b><span>Education, awareness and sales: the page people learn the market from, and buy from.</span></div>
+<div><b>TikTok</b><span>Engagement and awareness: games, POVs, trends and fast reactions that grow reach.</span></div>
+</div>
+</div>
+</div></section>
+
+<style>
+.skills{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:40px}
+.skills div{border-top:2px solid var(--acc);padding-top:16px}
+.skills h3{font-size:19px;font-weight:800;margin-bottom:12px}
+.skills ul{list-style:none;margin:0;padding:0;color:var(--mute);font-size:15px}
+.skills li{padding:5px 0;border-bottom:1px solid var(--line)}
+@media(max-width:900px){.skills{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 16px}}
+</style>
+<section id="skills"><div class="wrap">
+<h2>Skills</h2>
+<div class="skills">
+<div><h3>Strategy</h3><ul><li>Marketing strategy</li><li>Monthly content plans</li><li>Creative briefs</li><li>Competitor &amp; trend research</li><li>Brand positioning</li></ul></div>
+<div><h3>Content</h3><ul><li>Out-of-the-box ideas</li><li>Scripts, hooks &amp; captions</li><li>Storytelling</li><li>Interactive Stories</li><li>Arabic &amp; English copy</li></ul></div>
+<div><h3>Production</h3><ul><li>Mobile videography</li><li>Creative &amp; shoot direction</li><li>Video editing (CapCut)</li><li>Graphic design</li><li>AI video (Claude, Art4PSI)</li></ul></div>
+<div><h3>Growth</h3><ul><li>Meta ads: Facebook &amp; Instagram</li><li>Bayut &amp; Property Finder ads</li><li>Lead-quality tracking</li><li>Campaign analysis &amp; reports</li><li>Team leadership</li></ul></div>
+</div>
+</div></section>
+
+<style>
+.edu{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:40px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:24px}
+.card small{color:var(--acc2);font-size:13px}
+.card h3{font-size:21px;font-weight:800;margin:8px 0 8px}
+.card p{margin:0;color:var(--mute);font-size:15px}
+@media(max-width:860px){.edu{grid-template-columns:1fr}}
+</style>
+<section id="education"><div class="wrap">
+<h2>Education &amp; certifications</h2>
+<div class="edu">
+<div class="card"><small>2015 – 2019</small><h3>Ain Shams University</h3><p>Bachelor of Public Relations &amp; Advertising, Faculty of Arts, Mass Media Department.</p></div>
+<div class="card"><small>2019</small><h3>Social Media Diploma · IMFND</h3><p>Social media management &amp; analytics, marketing strategy, content creation, Facebook &amp; Instagram ads.</p></div>
+<div class="card"><small>2019</small><h3>Adobe Photoshop &amp; Illustrator</h3><p>Professional courses in both, the base of my design work.</p></div>
+</div>
+</div></section>
+
+<style>
+.job{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,2fr);gap:clamp(24px,5vw,64px);padding:clamp(40px,6vw,72px) 0;border-top:1px solid var(--line)}
+.job:first-of-type{border-top:0;padding-top:40px}
+.job .when{color:var(--acc2);font-size:14px}
+.job h3{font-size:clamp(26px,3.2vw,38px);font-weight:900;margin:10px 0 6px}
+.job .pos{font-weight:600}
+.job .loc{color:var(--mute);font-size:14px;margin-top:4px}
+.tag{display:inline-block;margin-top:18px;background:var(--acc);color:#140703;font-weight:700;font-size:13px;padding:6px 12px;border-radius:999px}
+.job ul{margin:0 0 26px;padding-left:18px;color:#d6d1c9}
+.job li{margin:0 0 8px}
+.job li::marker{color:var(--acc)}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:16px;overflow:hidden;margin:0 0 10px}
+.stats div{background:var(--panel);padding:16px}
+.stats b{display:block;font:800 26px/1 Archivo,sans-serif;font-stretch:112%}
+.stats span{color:var(--mute);font-size:13px}
+.note{color:var(--mute);font-size:13px;margin:0 0 28px}
+.past{display:grid;gap:0;margin-top:8px}
+.past div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;padding:16px 0;border-top:1px solid var(--line)}
+.past b{font-weight:600}.past span{color:var(--mute);font-size:14px}.past em{font-style:normal;color:var(--acc2);font-size:14px}
+.past p{grid-column:1/-1;margin:0;color:var(--mute);font-size:14px}
+@media(max-width:860px){.job{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section id="experience"><div class="wrap">
+<h2>Experience</h2>
+
+<div class="job" id="work">
+<div><div class="when">Oct 2025 – Present</div><h3>Property Shop Investment (PSI)</h3><div class="pos">Senior Content Creator</div><div class="loc">Abu Dhabi, UAE · PSI, PSI by the Sea &amp; PSI Hub pages</div><span class="tag">Every piece below: my idea, script &amp; direction</span></div>
+<div>
+<ul>
+<li>Own monthly content strategy and creative briefs across Instagram, TikTok, Facebook, Snapchat, LinkedIn, X and YouTube.</li>
+<li>Write every idea and script, direct the shoot with the videographer (angles, lighting, storytelling), then review and approve before it goes to the Marketing Manager.</li>
+<li>Cover developer launches, roadshows, awards, morning meetings and weekly briefings myself on mobile, edited and published in real time.</li>
+<li>Produce AI films end to end with Claude and Art4PSI, from concept to final cut.</li>
+<li>Create sales material (flyers, WhatsApp creatives, project highlights) that agents use with clients every day.</li>
+</ul>
+<div class="stats">
+<div><b>33K</b><span>Instagram followers</span></div>
+<div><b>652K</b><span>Instagram views, last 30 days</span></div>
+<div><b>447K</b><span>viewers in 60 days</span></div>
+<div><b>2.3K</b><span>shares in 60 days</span></div>
+<div><b>24.4K</b><span>TikTok followers</span></div>
+<div><b>47.5K</b><span>TikTok likes</span></div>
+<div><b>3.9K</b><span>likes in 60 days</span></div>
+<div><b>812</b><span>saves in 60 days</span></div>
+</div>
+<p class="note">Instagram insights for 16 Oct – 15 Dec 2026, plus the profile dashboards, as of Dec 2026.</p>
+</div>
+</div>
+<div data-gallery="psi"></div>
+
+<div class="job">
+<div><div class="when">Inside PSI</div><h3>PSI Creative Hub</h3><div class="pos">Marketing team page</div><div class="loc">@psi.creativehub</div><span class="tag">Fun, trendy, behind the scenes</span></div>
+<div><ul><li>The marketing team’s own page: office POVs, trends and humour that show the people behind the brand.</li><li>Two reels passed 2.68M views each and a third reached 859K.</li></ul></div>
+</div>
+<div data-gallery="hub"></div>
+
+<div class="job">
+<div><div class="when">Jan 2022 – Oct 2025</div><h3>Don Rite Real Estate</h3><div class="pos">Social Media Specialist</div><div class="loc">Abu Dhabi, UAE</div><span class="tag">One-person team: shot, edited, wrote &amp; designed it all</span></div>
+<div><ul>
+<li>First marketing hire: built the brand’s digital presence from zero across every platform.</li>
+<li>Planned monthly content, ran paid social and Bayut / Property Finder ads, and tracked lead quality with the sales team.</li>
+<li>Filmed in-office (green screen) and on-site at projects, edited everything, and designed all creatives.</li>
+<li>Worked with an external developer to launch the company website.</li>
+<li>Best Employee 2022, Best Performance 2023, and Bayut’s Certificate of Awesomeness ’23.</li>
+</ul></div>
+</div>
+<div data-gallery="dr"></div>
+
+<div class="job">
+<div><div class="when">2020 – 2022</div><h3>Cairo, Egypt</h3><div class="pos">Agencies &amp; brands</div><div class="loc">Strategy, media buying &amp; community</div></div>
+<div class="past">
+<div><b>Ebrand City Marketing Agency</b><em>2021 – 2022</em><span>Social Media Specialist</span><p>Strategies, content calendars and Facebook &amp; Instagram media buying for five clients, from retail to dental.</p></div>
+<div><b>DPM Marketing Agency</b><em>2020 – 2021</em><span>Account Manager</span><p>Content plans, outdoor shoots and paid campaigns for clinics, a café and a restaurant; tracked with Social Bakers and Fan Page Karma.</p></div>
+<div><b>Medical Empire</b><em>2020 – 2021</em><span>Account Manager</span><p>Ran ads that drove website traffic and sales, plus daily content and monthly reporting.</p></div>
+<div><b>Dream 2000 Store</b><em>2020 – 2021</em><span>Social Media Moderator</span><p>Handled 400+ messages a day and turned engagement data into better replies.</p></div>
+<div><b>Ingram Micro (Aptec)</b><em>2020 · 3 months</em><span>Marketing Coordinator, training</span><p>Campaign coordination and social content distribution.</p></div>
+</div>
+</div>
+</div></section>
+
+<style>
+.gal{margin:0 0 20px}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding:2px 0 14px;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tabs button{flex:none;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--panel);color:var(--mute);font:600 14px Inter,sans-serif;cursor:pointer}
+.tabs button sup{font-size:11px;margin-left:4px;opacity:.7}
+.tabs button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.ghead{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:baseline;margin:6px 0 16px}
+.ghead b{font:700 13px Inter,sans-serif;color:#140703;background:var(--acc2);padding:4px 10px;border-radius:999px}
+.ghead span{color:var(--mute);font-size:15px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:12px}
+.it{position:relative;border:0;padding:0;margin:0;background:var(--panel);border-radius:14px;overflow:hidden;cursor:pointer;aspect-ratio:9/16;color:var(--ink);text-align:left}
+.it.h{aspect-ratio:9/16}
+.it img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
+.it:hover img{transform:scale(1.04)}
+.it .cap{position:absolute;inset:auto 0 0 0;padding:40px 46px 12px 12px;background:linear-gradient(transparent,rgba(0,0,0,.88));font:600 14px/1.3 Inter,sans-serif}
+.it .st{position:absolute;top:10px;left:10px;background:var(--acc);color:#140703;font:700 12px Inter,sans-serif;padding:4px 8px;border-radius:999px}
+.it .pl{position:absolute;top:10px;right:10px;width:34px;height:34px;border-radius:50%;background:rgba(0,0,0,.55);display:grid;place-items:center}
+.it .pl::after{content:"";border-left:11px solid #fff;border-top:7px solid transparent;border-bottom:7px solid transparent;margin-left:3px}
+.it .du{position:absolute;bottom:12px;right:12px;font-size:12px;color:#ddd}
+.it.img{aspect-ratio:4/5}
+@media(max-width:520px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.it .cap{font-size:13px;padding:30px 9px 9px}}
+</style>
+
+<style>
+.pb{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(24px,5vw,64px);align-items:end;margin-bottom:28px}
+.pb .big{font:900 clamp(64px,10vw,140px)/.9 Archivo,sans-serif;font-stretch:125%;color:var(--acc)}
+.pb p{color:var(--mute);margin:12px 0 0}
+@media(max-width:860px){.pb{grid-template-columns:1fr}}
+</style>
+<section id="personal"><div class="wrap">
+<div class="pb">
+<div><h2>Personal brand</h2><p class="lead" style="margin-top:16px">@safo.content: my own page, where I test ideas before I use them for brands.</p></div>
+<div><div class="big">677K</div><p>views on one POV reel from a page with 816 followers: 54.5K views in the last 30 days alone. Proof the ideas travel without a big audience behind them.</p></div>
+</div>
+<div data-gallery="safo"></div>
+</div></section>
+
+<style>
+.aw{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:40px}
+.aw .card b{font:900 44px/1 Archivo,sans-serif;font-stretch:120%;color:var(--acc);display:block;margin-bottom:14px}
+@media(max-width:860px){.aw{grid-template-columns:1fr}}
+</style>
+<section id="awards"><div class="wrap">
+<h2>Accomplishments</h2>
+<div class="aw">
+<div class="card"><b>2022</b><h3>Best Employee</h3><p>Don Rite Real Estate</p></div>
+<div class="card"><b>2023</b><h3>Best Performance</h3><p>Don Rite Real Estate</p></div>
+<div class="card"><b>’23</b><h3>Certificate of Awesomeness</h3><p>Bayut, for outstanding performance in 2023</p></div>
+</div>
+</div></section>
+
+<style>
+#contact{background:var(--acc);color:#140703;border:0}
+#contact h2{font-size:clamp(44px,8vw,104px);font-weight:900;font-stretch:125%;line-height:.92}
+.ct{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:44px}
+.ct a{display:block;text-decoration:none;background:#140703;color:var(--ink);border-radius:18px;padding:22px;min-height:44px}
+.ct small{display:block;color:var(--acc2);font-size:13px;margin-bottom:6px}
+.ct span{font:700 clamp(17px,1.8vw,21px) Archivo,sans-serif;overflow-wrap:anywhere}
+footer{padding:28px 0;color:var(--mute);font-size:13px}
+@media(max-width:860px){.ct{grid-template-columns:1fr}}
+</style>
+<section id="contact"><div class="wrap">
+<h2>Let’s make<br>something people watch.</h2>
+<div class="ct">
+<a href="mailto:Mostafa_safo11@yahoo.com"><small>Email</small><span>Mostafa_safo11@yahoo.com</span></a>
+<a href="https://wa.me/971566224945"><small>WhatsApp / phone</small><span>+971 56 622 4945</span></a>
+<a href="https://www.instagram.com/safo.content/"><small>Instagram · Abu Dhabi</small><span>@safo.content</span></a>
+</div>
+</div></section>
+<footer><div class="wrap">© 2026 Mostafa Mohamed. Brand work shown with credit to Property Shop Investment and Don Rite Real Estate.</div></footer>
+
+<style>
+#lb{position:fixed;inset:0;z-index:50;background:rgba(5,5,6,.94);display:none;align-items:center;justify-content:center;padding:56px 64px}
+#lb.on{display:flex}
+#lb .stage{max-width:100%;max-height:100%;display:flex;flex-direction:column;align-items:center;gap:12px}
+#lb video,#lb img{max-width:min(92vw,1100px);max-height:calc(100vh - 150px);border-radius:12px;background:#000;display:block}
+#lb .ti{font:700 16px Archivo,sans-serif;text-align:center}
+#lb .ti span{color:var(--acc);margin-left:8px;font:600 14px Inter,sans-serif}
+#lb button{position:absolute;width:48px;height:48px;border-radius:50%;border:1px solid #333;background:#151517;color:#fff;font:400 24px/1 Inter,sans-serif;cursor:pointer}
+#lb .x{top:14px;right:14px}#lb .pv{left:12px;top:50%;margin-top:-24px}#lb .nx{right:12px;top:50%;margin-top:-24px}
+@media(max-width:600px){#lb{padding:60px 8px 70px}#lb .pv,#lb .nx{top:auto;bottom:12px;margin:0}#lb .pv{left:calc(50% - 60px)}#lb .nx{right:calc(50% - 60px)}}
+</style>
+<div id="lb" role="dialog" aria-modal="true" aria-label="Viewer"><div class="stage"><div id="lbm"></div><div class="ti" id="lbt"></div></div>
+<button class="x" aria-label="Close">×</button><button class="pv" aria-label="Previous">‹</button><button class="nx" aria-label="Next">›</button></div>
+
+<script>
+{
+const D={"psi":[{"k":"viral","n":"Viral & trend","c":"Idea, script & direction","d":"Instagram reels built on hooks, trends and storytelling: awareness that travels.","x":[{"v":"046","t":"Ramhan Island: A New Mission","h":0,"d":62.5,"s":"142K views"},{"v":"047","t":"One Call to Luxury","h":0,"d":26.0,"s":"211K views"},{"v":"048","t":"Ramhan Island: Smarter Solutions","h":0,"d":60.0,"s":"10.4K views"},{"v":"049","t":"Marsa Al Saadiyat: Something Big","h":0,"d":57.5,"s":"15.8K views"},{"v":"050","t":"Tony Baroud Visit","h":0,"d":29.1,"s":"169K views"},{"v":"051","t":"Marsa Al Saadiyat: Two Kids","h":0,"d":71.3,"s":"128K views"},{"v":"052","t":"Al Naseem Show Villa","h":0,"d":62.1},{"v":"053","t":"World Cup 2026: More Than a Game","h":0,"d":41.3,"s":"16.5K views"},{"v":"054","t":"The PSI Song","h":0,"d":56.7},{"v":"055","t":"Al Hudayriyat Island Motion","h":0,"d":64.5},{"v":"056","t":"Ohana Phase II Teaser","h":0,"d":9.5},{"v":"057","t":"PSI by the Sea: Meet Our Team","h":0,"d":15.3},{"v":"058","t":"PSI Hub: Meet Our Team","h":0,"d":48.4},{"v":"059","t":"Saadiyat Island Awareness","h":0,"d":61.2},{"v":"060","t":"Trend: Wrong Era","h":0,"d":41.4},{"v":"061","t":"Trend: Busy Day","h":0,"d":19.5},{"v":"062","t":"Trend: Map Pin to Yas","h":0,"d":24.7},{"v":"063","t":"Abu Dhabi’s #1 Brokerage","h":0,"d":16.1}]},{"k":"sales","n":"Sales","c":"Idea, script & direction","d":"Launch and listing videos written to move buyers from interest to enquiry.","x":[{"v":"039","t":"Tara Park","h":0,"d":40.3},{"v":"040","t":"Al Reem Hills Show Villas","h":0,"d":60.6},{"v":"041","t":"Binghatti Visit","h":0,"d":30.6},{"v":"042","t":"Modon New Launch","h":0,"d":60.4},{"v":"043","t":"Al Ghadeer Launch","h":0,"d":62.9},{"v":"044","t":"The Grounds","h":0,"d":63.6},{"v":"045","t":"Al Markaz by Modon","h":0,"d":68.2}]},{"k":"edu","n":"Educational","c":"Idea, script & direction","d":"Explainers that make PSI the page people learn the market from.","x":[{"v":"037","t":"Etihad Rail: Across the UAE, Faster","h":0,"d":56.4},{"v":"038","t":"Al Reem Island: A Way of Living","h":0,"d":55.5}]},{"k":"coverage","n":"Event coverage","c":"Shot on mobile & edited by me","d":"Launches, roadshows, awards, morning meetings and weekly briefings, filmed and cut on the spot.","x":[{"v":"022","t":"UAE National Day","h":0,"d":59.2},{"v":"029","t":"Ohana Phase II Event","h":0,"d":44.5},{"v":"030","t":"Ohana Phase II Event","h":0,"d":43.8},{"v":"031","t":"Morning Meeting","h":0,"d":35.6},{"v":"032","t":"Morning Meeting","h":0,"d":22.2},{"v":"033","t":"Missoni Launch","h":0,"d":54.7},{"v":"034","t":"Aldar Awards 2026","h":0,"d":58.4},{"v":"035","t":"Aldar Awards 2026","h":0,"d":59.2},{"v":"036","t":"Livex Coverage","h":0,"d":53.3},{"v":"023","t":"Artery Imkan Awareness","h":0,"d":31.9},{"v":"024","t":"Ohana Sales Manager Video","h":0,"d":39.2},{"v":"025","t":"Weekly Briefing","h":0,"d":22.0},{"v":"026","t":"Livex Video","h":0,"d":39.3},{"v":"027","t":"Ohana Event Engagement Short Video","h":0,"d":14.0},{"v":"028","t":"Ohana Event Engagement Short Video","h":0,"d":14.2}]},{"k":"agents","n":"Agent videos","c":"Shot on mobile & edited by me","d":"Agents on location at roadshows, launches and show units, filmed and edited fast.","x":[{"v":"000","t":"Ramhan Island","h":0,"d":55.9},{"v":"001","t":"Aldar Roadshow","h":0,"d":25.4},{"v":"002","t":"Waterfront by Missoni","h":0,"d":45.0},{"v":"003","t":"Waterfront by Missoni","h":0,"d":48.2},{"v":"004","t":"The Canopies Event","h":0,"d":26.4},{"v":"005","t":"Ohana Phase 2","h":0,"d":23.5},{"v":"006","t":"Taraf Roadshow","h":0,"d":13.1},{"v":"007","t":"Artery by Imkan","h":0,"d":18.0}]},{"k":"ai","n":"AI films","c":"Made A–Z by me with Claude & Art4PSI","d":"Concept, script, generation and edit: produced end to end with AI tools.","x":[{"v":"011","t":"Christmas 2026","h":0,"d":90.2},{"v":"012","t":"Waterfront by Missoni","h":0,"d":42.6},{"v":"013","t":"PSI Awareness Film","h":0,"d":35.1}]},{"k":"aidir","n":"AI · idea & direction","c":"Idea & creative direction","d":"AI productions where I wrote the idea and directed the result.","x":[{"v":"008","t":"Waterfront by Missoni","h":0,"d":65.2},{"v":"009","t":"Halloween 2026","h":0,"d":55.4},{"v":"010","t":"The New Tesla","h":0,"d":45.3}]},{"k":"uae","n":"UAE occasions","c":"Idea, script & direction","d":"National moments: Eid Al Etihad, Commemoration Day, Emirati Women’s Day.","x":[{"v":"014","t":"Eid Al Etihad 54","h":0,"d":92.1},{"v":"015","t":"Eid Al Etihad 55","h":1,"d":143.6},{"v":"016","t":"Eid Al Etihad 55","h":1,"d":85.1},{"v":"017","t":"Emirati Women’s Day 2026","h":1,"d":83.9},{"v":"018","t":"Commemoration Day 2026","h":0,"d":29.5},{"v":"019","t":"UAE Film","h":0,"d":61.0},{"v":"020","t":"UAE Film II","h":0,"d":80.1},{"v":"021","t":"Sphere Abu Dhabi","h":0,"d":59.9}]},{"k":"tiktok","n":"TikTok","c":"Idea, script & direction","d":"TikTok is for engagement and awareness: games, POVs, trends and quick reactions.","x":[{"v":"064","t":"Car Reaction Trend","h":0,"d":41.4},{"v":"075","t":"Have You Heard About Binghatti?","h":0,"d":22.2},{"v":"086","t":"","h":0,"d":66.7},{"v":"089","t":"","h":0,"d":46.5},{"v":"090","t":"","h":0,"d":25.4},{"v":"091","t":"Where Are You?","h":0,"d":36.8},{"v":"092","t":"Have You Heard About Our Offer?","h":0,"d":34.4},{"v":"093","t":"","h":0,"d":60.0},{"v":"094","t":"Videographer Said “Trust the Process”","h":0,"d":12.7},{"v":"065","t":"","h":0,"d":25.9},{"v":"066","t":"","h":0,"d":16.0},{"v":"067","t":"Football Lookalike Trend","h":0,"d":53.1},{"v":"068","t":"Award Moment","h":0,"d":11.9},{"v":"069","t":"Not Pre-Approved?","h":0,"d":14.5},{"v":"070","t":"","h":0,"d":18.8},{"v":"071","t":"","h":0,"d":18.0},{"v":"072","t":"Street Interview","h":0,"d":47.6},{"v":"073","t":"","h":0,"d":10.5},{"v":"074","t":"10 Things to Do in Abu Dhabi","h":0,"d":13.6},{"v":"076","t":"Biggest First-Time Buyer Mistake","h":0,"d":42.0},{"v":"077","t":"2022 vs Today: 1.5M AED","h":0,"d":16.7},{"v":"078","t":"We Just Got Married","h":0,"d":18.9},{"v":"079","t":"World Cup Match Ball Quiz","h":0,"d":69.0},{"v":"080","t":"Client Drive & Tour","h":0,"d":52.7},{"v":"081","t":"Reversed Letters Game","h":0,"d":53.3},{"v":"082","t":"Buy or Rent?","h":0,"d":15.2},{"v":"083","t":"","h":0,"d":14.2},{"v":"084","t":"2020 vs 2025: Noya Villa","h":0,"d":36.7},{"v":"085","t":"POV: How Fast We Respond","h":0,"d":5.2},{"v":"087","t":"","h":0,"d":64.9},{"v":"088","t":"","h":0,"d":14.1}]},{"k":"designs","n":"Designs & flyers","c":"Content & art direction, with the designer","d":"I write the copy and direct every design before it goes to the marketing manager.","x":[{"i":"psi-d1","t":"Waterfront by Missoni"},{"i":"psi-d2","t":"Where Italian Design Meets the Water"},{"i":"psi-d3","t":"Between the Sea & Canal"},{"i":"psi-d4","t":"Ohana: Phase II"},{"i":"psi-d5","t":"Something Big Is Coming"},{"i":"psi-d6","t":"Manchester City Residences"},{"i":"psi-d7","t":"Father’s Day"},{"i":"psi-d8","t":"Zayed National Museum"},{"i":"psi-d9","t":"Villa for Sale: Yas Acres"},{"i":"psi-d10","t":"One Residence"},{"i":"psi-d11","t":"The Grounds by Aldar"},{"i":"psi-d12","t":"Riviera Residences"}]},{"k":"carousel","n":"Carousels","c":"Idea & content","d":"Trend-led carousel posts written to be saved and shared.","x":[{"i":"car4","t":"Swipe Left","s":"136K views"},{"i":"car1","t":"PSI Office Trend","s":"22.7K views"},{"i":"car3","t":"The PSI Desk","s":"13K views"}]}],"hub":[{"v":"095","t":"POV: Office Reaction","h":0,"d":28.4,"s":"2.68M views"},{"v":"096","t":"POV: Covering a Colleague","h":0,"d":8.7,"s":"2.68M views"},{"v":"097","t":"Wait for It…","h":0,"d":13.1,"s":"859K views"},{"v":"098","t":"POV: Daily Routine at Work","h":0,"d":18.4,"s":"157K views"},{"v":"099","t":"Videographers","h":0,"d":8.7,"s":"14.9K views"},{"i":"ch-post","t":"PSI Creative Hub Poster","s":"11.4K views"}],"dr":[{"k":"drv","n":"Videos","c":"Shot, edited & written by me","d":"Podcasts, listings, launches, site visits and office trends, all made solo.","x":[{"v":"100","t":"You Wanna See Something Cool?","h":0,"d":31.5},{"v":"103","t":"Podcast: The Market","h":0,"d":55.8},{"v":"104","t":"Waterfront Listing","h":0,"d":57.2},{"v":"105","t":"Podcast: 3 Secrets","h":0,"d":33.0},{"v":"106","t":"Podcast: Simple Investment","h":0,"d":47.8},{"v":"107","t":"Podcast: Why This Island?","h":0,"d":54.6},{"v":"108","t":"Burtville Launch","h":0,"d":28.7},{"v":"109","t":"Taraf Site Visit","h":0,"d":35.0},{"v":"110","t":"Iftar Event Reportage","h":0,"d":30.8},{"v":"101","t":"Office Trend","h":0,"d":29.3},{"v":"102","t":"Office Trend II","h":0,"d":28.6}]},{"k":"drd","n":"Designs","c":"Designed by me","d":"Launch and listing creatives in Arabic and English.","x":[{"i":"dr-d1","t":"Gardenia Bay"},{"i":"dr-d2","t":"Invest in Yas Island"},{"i":"dr-d3","t":"Sea La Vie: Yas Bay"},{"i":"dr-d4","t":"Sama Yas"},{"i":"dr-d5","t":"Mamsha Gardens"},{"i":"dr-d6","t":"Aquarise"},{"i":"dr-d7","t":"The Beach House"}]}],"safo":[{"v":"111","t":"POV: Football With the Team","h":0,"d":9.2,"s":"232K views"},{"v":"112","t":"POV: Over 30","h":0,"d":11.2,"s":"677K views"},{"v":"113","t":"POV: Egypt Wins","h":0,"d":9.6,"s":"337K views"},{"v":"114","t":"World Cup Reaction","h":0,"d":7.2,"s":"104K views"},{"v":"115","t":"2010 Flashback","h":0,"d":10.2,"s":"40K views"}]};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const dur=d=>{d=Math.round(d);return Math.floor(d/60)+':'+String(d%60).padStart(2,'0')};
+let cur=[],idx=0;
+const card=(x,i)=>x.v
+ ?`<button class="it" data-i="${i}"><img loading="lazy" src="p/${x.v}.jpg" alt=""><span class="pl"></span>${x.s?`<span class="st">${esc(x.s)}</span>`:''}<span class="cap">${esc(x.t)}</span><span class="du">${dur(x.d)}</span></button>`
+ :`<button class="it img" data-i="${i}"><img loading="lazy" src="img/${x.i}-t.jpg" alt="">${x.s?`<span class="st">${esc(x.s)}</span>`:''}<span class="cap">${esc(x.t)}</span></button>`;
+function gallery(el,groups){
+  const one=!Array.isArray(groups[0]?.x);
+  if(one)groups=[{k:'all',n:'',c:'',d:'',x:groups}];
+  el.className='gal';
+  el.innerHTML=(groups.length>1?`<div class="tabs" role="toolbar">${groups.map((g,j)=>`<button aria-pressed="${j?'false':'true'}" data-g="${j}">${esc(g.n)}<sup>${g.x.length}</sup></button>`).join('')}</div>`:'')+`<div class="ghead"></div><div class="grid"></div>`;
+  const head=el.querySelector('.ghead'),grid=el.querySelector('.grid');
+  let items=[];
+  const show=j=>{const g=groups[j];items=g.x;
+    head.innerHTML=g.c?`<b>${esc(g.c)}</b><span>${esc(g.d)}</span>`:'';head.style.display=g.c?'':'none';
+    grid.innerHTML=items.map(card).join('');
+    el.querySelectorAll('.tabs button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.g==j))};
+  el.addEventListener('click',e=>{const t=e.target.closest('[data-g]');if(t){show(+t.dataset.g);return}
+    const c=e.target.closest('.it');if(c)open(items,+c.dataset.i)});
+  show(0);
+}
+const lb=document.getElementById('lb'),m=document.getElementById('lbm'),tt=document.getElementById('lbt');
+function render(){const x=cur[idx];
+  m.innerHTML=x.v?`<video src="v/${x.v}.mp4" poster="p/${x.v}.jpg" controls autoplay playsinline></video>`:`<img src="img/${x.i}.jpg" alt="">`;
+  tt.innerHTML=esc(x.t)+(x.s?`<span>${esc(x.s)}</span>`:'');
+  const v=m.querySelector('video');if(v){const p=v.play();if(p)p.catch(()=>{})}}
+function open(list,i){cur=list;idx=i;lb.classList.add('on');document.body.style.overflow='hidden';render();lb.querySelector('.x').focus()}
+function close(){lb.classList.remove('on');m.innerHTML='';document.body.style.overflow=''}
+const step=d=>{idx=(idx+d+cur.length)%cur.length;render()};
+lb.querySelector('.x').onclick=close;lb.querySelector('.pv').onclick=()=>step(-1);lb.querySelector('.nx').onclick=()=>step(1);
+lb.addEventListener('click',e=>{if(e.target===lb)close()});
+document.addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;if(e.key==='Escape')close();if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)});
+document.querySelectorAll('[data-gallery]').forEach(el=>gallery(el,D[el.dataset.gallery]));
+}
+</script>
+</body>
+</html>
