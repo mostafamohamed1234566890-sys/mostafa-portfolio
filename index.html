@@ -410,6 +410,8 @@ function openLB(list,i){cur=list;idx=i;lb.classList.add('on');document.body.styl
 function close(){lb.classList.remove('on');lbi.innerHTML='';document.body.style.overflow=''}
 lb.querySelector('.x').onclick=close;lb.querySelector('.pv').onclick=()=>{idx=(idx-1+cur.length)%cur.length;show()};lb.querySelector('.nx').onclick=()=>{idx=(idx+1)%cur.length;show()};
 lb.addEventListener('click',e=>{if(e.target===lb)close()});
+function deep(){const m=location.hash.match(/^#(v|i)=([\w-]+)$/);if(!m)return;const all=[];const add=l=>{if(l&&l.length)all.push(l)};for(const k in D){const a=D[k];if(a[0]&&a[0].x)a.forEach(g=>add(g.x));else add(a)}for(const l of all){const i=l.findIndex(x=>(m[1]=='v'?x.v:x.i)===m[2]);if(i>=0){openLB(l,i);return}}}
+addEventListener('hashchange',deep);setTimeout(deep,400);
 addEventListener('keydown',e=>{if(lb.classList.contains('on')){if(e.key==='Escape')close();if(e.key==='ArrowRight')lb.querySelector('.nx').click();if(e.key==='ArrowLeft')lb.querySelector('.pv').click()}});
 }
 </script>
