@@ -7,9 +7,10 @@
 <meta name="claude:search" content="A cinematic dark portfolio website for a senior content creator and social media specialist. A portrait forms from particles, then work plays inside a curved 3D carousel that turns as you scroll, with insights shown beside each reel. Also called a showreel site, creative portfolio or online CV.">
 <link rel="artifact-thumbnail" href="thumb.jpg">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 140 120%27%3E%3Cpolygon points=%2740,10 132,60 64,62%27 fill=%27%23BE13F5%27/%3E%3Cpolygon points=%2740,10 64,62 40,110%27 fill=%27%237A0BA3%27/%3E%3Cpolygon points=%2764,62 132,60 40,110%27 fill=%27%23031222%27/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" href="f/archivo.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="f/inter.woff2" as="font" type="font/woff2" crossorigin>
 <style>
+@font-face{font-family:Archivo;src:url(f/archivo.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+@font-face{font-family:Inter;src:url(f/inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
 :root{color-scheme:dark;--bg:#031222;--bg2:#020A14;--panel:#0A1A2E;--line:#1C2C46;--ink:#EEEAF6;--mute:#9BA6BC;--v:#BE13F5;--v2:#E3A6FF}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:70px}
@@ -43,31 +44,33 @@ nav .links a{text-decoration:none;color:var(--mute)}nav .links a:hover{color:var
 </style>
 <nav id="nav"><div class="wrap">
 <a class="brand" href="#top" aria-label="Mostafa Mohamed, home"><svg width="40" height="34" viewBox="0 0 140 120" aria-hidden="true"><defs><linearGradient id="lgN" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E07BFF"/><stop offset="1" stop-color="#BE13F5"/></linearGradient></defs><path d="M8 66 h14 M14 80 h20 M4 52 h10" stroke="#EEEAF6" stroke-width="6" stroke-linecap="round" opacity=".5"/><polygon points="40,10 132,60 64,62" fill="url(#lgN)"/><polygon points="40,10 64,62 40,110" fill="#7A0BA3"/><polygon points="64,62 132,60 40,110" fill="#EEEAF6"/></svg><b>MOSTAFA MOHAMED</b></a>
-<div class="links"><a href="#about">ABOUT</a><a href="#platforms">PLATFORMS</a><a href="#work">WORK</a><a href="#awards">CERTIFICATES</a></div>
+<div class="links"><a href="#about">ABOUT</a><a href="#work">WORK</a><a href="#platforms">PLATFORMS</a><a href="#awards">CERTIFICATES</a></div>
 <a class="btn v" href="#contact" style="min-height:40px;padding:0 18px;font-size:14px">Let’s talk</a>
 </div></nav>
 
 <style>
 #top{height:100vh;min-height:620px;overflow:hidden;background:radial-gradient(60% 70% at 70% 45%,#2B0A44 0%,var(--bg) 60%)}
-.hn{position:absolute;left:clamp(16px,4vw,48px);top:16vh;font:900 clamp(64px,13.5vw,210px)/.84 Archivo,sans-serif;font-stretch:125%;letter-spacing:-.02em;pointer-events:none;z-index:1}
+.hn{position:absolute;left:clamp(16px,4vw,48px);top:16vh;font:900 clamp(64px,11.5vw,180px)/.84 Archivo,sans-serif;font-stretch:125%;letter-spacing:-.02em;pointer-events:none;z-index:1}
 .hn span{display:block;color:transparent;-webkit-text-stroke:2px var(--v)}
-#pc{position:absolute;right:clamp(0px,6vw,110px);bottom:0;height:88%;aspect-ratio:260/348;z-index:2}
+#pc{position:absolute;right:clamp(0px,7vw,130px);bottom:0;height:80%;aspect-ratio:771/1192;z-index:2}
 #pc canvas,#pc img{position:absolute;inset:0;width:100%;height:100%}
-#pc img{opacity:0;transition:opacity 1s}
+#pc img{opacity:1}
 .ht{position:absolute;left:clamp(18px,4vw,48px);bottom:9vh;width:min(470px,88vw);z-index:3}
 .ht p{margin:0;font:700 clamp(20px,2.2vw,28px)/1.25 Archivo,sans-serif;font-stretch:110%}
 .ht small{display:block;margin-top:12px;color:var(--mute);font-size:15px}
 .ht .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
 .cue{position:absolute;right:clamp(18px,4vw,48px);bottom:28px;z-index:3;font-size:12px;letter-spacing:.2em;color:var(--mute);writing-mode:vertical-rl}
 #top::after{content:"";position:absolute;inset:auto 0 0;height:45%;background:linear-gradient(transparent,var(--bg));z-index:2;pointer-events:none}
-@media(max-width:760px){#pc{right:-12%;height:70%;opacity:.9}.hn{top:13vh}.ht{bottom:5vh}.cue{display:none}}
+@media(max-width:760px){#top{min-height:600px}.hn{top:86px;left:0;right:0;text-align:center;font-size:13.2vw;font-stretch:112%;line-height:.88}.hn span{-webkit-text-stroke:1.5px var(--v)}#pc{right:auto;left:50%;transform:translateX(-50%);top:calc(96px + 21vw);bottom:auto;height:calc(100% - 96px - 21vw)}.ht{left:16px;right:16px;width:auto;bottom:22px;text-align:center}.ht p{font-size:19px}.ht small{font-size:14px;margin-top:6px}.ht .cta{justify-content:center;margin-top:16px}.cue{display:none}#top::after{height:38%}}
+@media(max-width:420px){.brand b{font-size:11px;letter-spacing:.1em;padding:5px 7px;white-space:nowrap}nav .wrap{gap:10px}nav .btn{white-space:nowrap}}
+@media(max-width:375px){.brand b{display:none}}
 </style>
 <section id="top">
 <h1 class="hn">MOSTAFA<span>MOHAMED</span></h1>
 <div id="pc"><canvas id="pcv"></canvas><img id="pimg" src="img/me.webp" alt="Mostafa Mohamed"></div>
 <div class="ht">
 <p>Senior Content Creator &amp; Social Media Specialist</p>
-<small>I build brands from the first idea to the sold-out launch.</small>
+<small>Strategy, scripts, shooting and edits: one mind behind every frame.</small>
 <div class="cta"><a class="btn v" href="#work">Watch my work</a><a class="btn" href="#contact" style="background:rgba(3,18,34,.6)">Contact</a></div>
 </div>
 <div class="cue">SCROLL</div>
@@ -75,7 +78,7 @@ nav .links a{text-decoration:none;color:var(--mute)}nav .links a:hover{color:var
 
 <style>
 #about{padding:clamp(90px,14vw,180px) 0}
-.stmt{font:800 clamp(28px,4.4vw,58px)/1.12 Archivo,sans-serif;font-stretch:112%;max-width:1100px}
+.stmt{font:800 clamp(23px,4.4vw,58px)/1.15 Archivo,sans-serif;font-stretch:112%;max-width:1100px}
 .stmt .w{opacity:.14;transition:opacity .25s}
 .stmt .w.on{opacity:1}.stmt .w.v{color:var(--v2)}
 .steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:70px}
@@ -94,47 +97,6 @@ nav .links a{text-decoration:none;color:var(--mute)}nav .links a:hover{color:var
 <div class="rv"><b><i>→</i>Production</b><p>Shoot direction, mobile filming, editing and AI films.</p></div>
 <div class="rv"><b><i>→</i>Launch &amp; growth</b><p>Paid campaigns, lead quality and reporting that drive sales.</p></div>
 </div>
-</div></section>
-
-<style>
-#platforms{padding:clamp(70px,10vw,140px) 0;background:var(--bg2)}
-.pg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:46px;perspective:1000px}
-.pf{background:linear-gradient(160deg,#0D2038,#071426);border:1px solid var(--line);border-radius:22px;padding:28px;transition:transform .3s,border-color .3s;transform-style:preserve-3d}
-.pf:hover{border-color:var(--v)}
-.pf svg{width:44px;height:44px;margin-bottom:18px}
-.pf h3{font-size:24px;font-weight:800;margin-bottom:8px}
-.pf p{margin:0;color:var(--mute);font-size:15px}
-@media(max-width:900px){.pg{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:560px){.pg{grid-template-columns:1fr}}
-</style>
-<section id="platforms"><div class="wrap">
-<div class="kick">Platforms</div>
-<h2 class="rv">Six platforms.<br>Six different jobs.</h2>
-<div class="pg">
-<div class="pf rv"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="6" width="36" height="36" rx="11" fill="none" stroke="#E3A6FF" stroke-width="3.5"/><circle cx="24" cy="24" r="8" fill="none" stroke="#E3A6FF" stroke-width="3.5"/><circle cx="34.5" cy="13.5" r="2.4" fill="#E3A6FF"/></svg><h3>Instagram</h3><p>Reels that teach and sell: market explainers, launches, agent stories and carousels people save.</p></div>
-<div class="pf rv"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M27 6v24a7 7 0 1 1-7-7" fill="none" stroke="#E3A6FF" stroke-width="3.5" stroke-linecap="round"/><path d="M27 6c1 6 5 9 11 9" fill="none" stroke="#E3A6FF" stroke-width="3.5" stroke-linecap="round"/></svg><h3>TikTok</h3><p>Engagement and reach: trends, games, street POVs and fast reactions that travel.</p></div>
-<div class="pf rv"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="6" width="36" height="36" rx="6" fill="none" stroke="#E3A6FF" stroke-width="3.5"/><path d="M15 21v12M15 15v.5M22 33V21m0 5c0-3 2-5 5-5s5 2 5 5v7" fill="none" stroke="#E3A6FF" stroke-width="3.5" stroke-linecap="round"/></svg><h3>LinkedIn</h3><p>Authority: market insight, company milestones, team culture and hiring.</p></div>
-<div class="pf rv"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="4" y="11" width="40" height="26" rx="8" fill="none" stroke="#E3A6FF" stroke-width="3.5"/><path d="M20 18l10 6-10 6z" fill="#E3A6FF"/></svg><h3>YouTube</h3><p>Long-form tours, podcasts and launch films, with Shorts to pull in new viewers.</p></div>
-<div class="pf rv"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 6c-6 0-10 4.5-10 11v5l-4 2c2 2 4 2 4 3-1 3-4 5-7 6 2 1 4 1 5 2 1 2 2 3 4 3 2 0 4 2 8 2s6-2 8-2c2 0 3-1 4-3 1-1 3-1 5-2-3-1-6-3-7-6 0-1 2-1 4-3l-4-2v-5c0-6.5-4-11-10-11z" fill="none" stroke="#E3A6FF" stroke-width="3" stroke-linejoin="round"/></svg><h3>Snapchat</h3><p>Behind the scenes and same-day event stories for a younger Gulf audience.</p></div>
-<div class="pf rv"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M9 8l30 32M39 8L9 40" stroke="#E3A6FF" stroke-width="3.5" stroke-linecap="round"/></svg><h3>X</h3><p>Real-time launch news, announcements and quick market takes.</p></div>
-</div>
-</div></section>
-
-<style>
-#cv{padding:clamp(70px,10vw,130px) 0}
-.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(30px,6vw,80px)}
-.list{list-style:none;margin:20px 0 0;padding:0}
-.list li{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
-.list li span{color:var(--mute);font-size:14px;text-align:right}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
-.chips span{border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:14px}
-@media(max-width:820px){.two{grid-template-columns:1fr}}
-</style>
-<section id="cv"><div class="wrap two">
-<div class="rv"><div class="kick">Skills</div><h3 style="font-size:clamp(26px,3vw,38px);font-weight:900">What I bring</h3>
-<div class="chips"><span>Marketing strategy</span><span>Content plans</span><span>Creative ideas</span><span>Scripts &amp; copy (AR/EN)</span><span>Shoot direction</span><span>Mobile videography</span><span>Video editing</span><span>Graphic design</span><span>AI video · Claude &amp; Art4PSI</span><span>Meta ads</span><span>Bayut &amp; Property Finder</span><span>Analytics &amp; reporting</span><span>Team leadership</span></div></div>
-<div class="rv"><div class="kick">Education</div><h3 style="font-size:clamp(26px,3vw,38px);font-weight:900">Where I learned</h3>
-<ul class="list"><li><b>BA Public Relations &amp; Advertising</b><span>Ain Shams University<br>2015 – 2019</span></li><li><b>Social Media Diploma</b><span>IMFND · 2019</span></li><li><b>Adobe Photoshop &amp; Illustrator</b><span>Professional courses · 2019</span></li></ul></div>
 </div></section>
 
 <style>
@@ -201,14 +163,6 @@ nav .links a{text-decoration:none;color:var(--mute)}nav .links a:hover{color:var
 <div class="wrap" style="padding-top:70px"><div class="kick">PSI</div><h3 class="rv" style="font-size:clamp(28px,3.6vw,46px);font-weight:900;font-stretch:125%">Viral &amp; Trendy Carousel Posts</h3><p class="rv" style="color:var(--mute);margin:10px 0 0;max-width:52ch">A few picks from the many carousels I’ve written for PSI, each with its insights.</p></div>
 <div class="pin" data-c="psicar"></div>
 
-<div class="co"><div class="wrap coh">
-<div class="rv"><div class="when">Inside PSI</div><h3>PSI Creative Hub</h3><div class="pos">The marketing team’s own page</div>
-<span class="tag">Fun, trendy, behind the scenes</span>
-<ul><li>Office POVs, trends and humour that show the people behind the brand.</li></ul>
-<div class="pages"><a href="https://www.instagram.com/psi.creativehub/">PSI Creative Hub ↗</a></div></div>
-<div class="shots rv"><img src="img/page-hub.jpg" alt="PSI Creative Hub Instagram profile"><img src="img/page-hub2.jpg" alt="PSI Creative Hub reels grid"></div>
-</div></div>
-<div class="pin" data-c="hub"></div>
 
 <div class="co"><div class="wrap coh">
 <div class="rv"><div class="when">Jan 2022 – Oct 2025 · Abu Dhabi</div><h3>Don Rite Real Estate</h3><div class="pos">Social Media Specialist</div>
@@ -220,6 +174,14 @@ nav .links a{text-decoration:none;color:var(--mute)}nav .links a:hover{color:var
 <div class="shots rv"><img src="img/page-dr.jpg" alt="Don Rite Instagram profile"><img src="img/dr-d1.jpg" alt="Don Rite design"></div>
 </div></div>
 <div class="pin" data-c="dr"></div>
+<div class="co"><div class="wrap coh">
+<div class="rv"><div class="when">Inside PSI</div><h3>PSI Creative Hub</h3><div class="pos">The marketing team’s own page</div>
+<span class="tag">Fun, trendy, behind the scenes</span>
+<ul><li>Office POVs, trends and humour that show the people behind the brand.</li></ul>
+<div class="pages"><a href="https://www.instagram.com/psi.creativehub/">PSI Creative Hub ↗</a></div></div>
+<div class="shots rv"><img src="img/page-hub.jpg" alt="PSI Creative Hub Instagram profile"><img src="img/page-hub2.jpg" alt="PSI Creative Hub reels grid"></div>
+</div></div>
+<div class="pin" data-c="hub"></div>
 
 <div class="co"><div class="wrap">
 <div class="when rv">2020 – 2022 · Cairo</div><h3 class="rv" style="font-size:clamp(30px,4vw,52px);font-weight:900;font-stretch:125%;margin:10px 0 18px">Agencies &amp; brands</h3>
@@ -234,13 +196,54 @@ nav .links a{text-decoration:none;color:var(--mute)}nav .links a:hover{color:var
 
 <section id="personal" style="padding-top:clamp(70px,10vw,130px)">
 <div class="wrap coh">
-<div class="rv"><div class="kick">Personal brand</div><h2>@safo.content</h2>
+<div class="rv"><div class="kick">Personal brand · @safo.content</div><h2>Another Side of Me</h2>
 <p style="color:var(--mute);font-size:17px;max-width:46ch;margin:18px 0 0">My own page, just for fun: comedy, football and everyday POVs. No brief and no budget, only ideas that make people laugh and share.</p>
 <div class="pages"><a href="https://www.instagram.com/safo.content/">Visit @safo.content ↗</a></div></div>
 <div class="shots one rv"><img src="img/page-safo.jpg" alt="safo.content Instagram profile"></div>
 </div>
 <div class="pin" data-c="safo"></div>
 </section>
+
+<style>
+#platforms{padding:clamp(70px,10vw,140px) 0;background:var(--bg2)}
+.pg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:46px;perspective:1000px}
+.pf{background:linear-gradient(160deg,#0D2038,#071426);border:1px solid var(--line);border-radius:22px;padding:28px;transition:transform .3s,border-color .3s;transform-style:preserve-3d}
+.pf:hover{border-color:var(--v)}
+.pf svg{width:44px;height:44px;margin-bottom:18px}
+.pf h3{font-size:24px;font-weight:800;margin-bottom:8px}
+.pf p{margin:0;color:var(--mute);font-size:15px}
+@media(max-width:900px){.pg{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.pg{grid-template-columns:1fr}}
+</style>
+<section id="platforms"><div class="wrap">
+<div class="kick">Platforms</div>
+<h2 class="rv">Six platforms.<br>Six different jobs.</h2>
+<div class="pg">
+<div class="pf rv"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="6" width="36" height="36" rx="11" fill="none" stroke="#E3A6FF" stroke-width="3.5"/><circle cx="24" cy="24" r="8" fill="none" stroke="#E3A6FF" stroke-width="3.5"/><circle cx="34.5" cy="13.5" r="2.4" fill="#E3A6FF"/></svg><h3>Instagram</h3><p>Reels that teach and sell: market explainers, launches, agent stories and carousels people save.</p></div>
+<div class="pf rv"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M27 6v24a7 7 0 1 1-7-7" fill="none" stroke="#E3A6FF" stroke-width="3.5" stroke-linecap="round"/><path d="M27 6c1 6 5 9 11 9" fill="none" stroke="#E3A6FF" stroke-width="3.5" stroke-linecap="round"/></svg><h3>TikTok</h3><p>Engagement and reach: trends, games, street POVs and fast reactions that travel.</p></div>
+<div class="pf rv"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="6" width="36" height="36" rx="6" fill="none" stroke="#E3A6FF" stroke-width="3.5"/><path d="M15 21v12M15 15v.5M22 33V21m0 5c0-3 2-5 5-5s5 2 5 5v7" fill="none" stroke="#E3A6FF" stroke-width="3.5" stroke-linecap="round"/></svg><h3>LinkedIn</h3><p>Authority: market insight, company milestones, team culture and hiring.</p></div>
+<div class="pf rv"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="4" y="11" width="40" height="26" rx="8" fill="none" stroke="#E3A6FF" stroke-width="3.5"/><path d="M20 18l10 6-10 6z" fill="#E3A6FF"/></svg><h3>YouTube</h3><p>Long-form tours, podcasts and launch films, with Shorts to pull in new viewers.</p></div>
+<div class="pf rv"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 6c-6 0-10 4.5-10 11v5l-4 2c2 2 4 2 4 3-1 3-4 5-7 6 2 1 4 1 5 2 1 2 2 3 4 3 2 0 4 2 8 2s6-2 8-2c2 0 3-1 4-3 1-1 3-1 5-2-3-1-6-3-7-6 0-1 2-1 4-3l-4-2v-5c0-6.5-4-11-10-11z" fill="none" stroke="#E3A6FF" stroke-width="3" stroke-linejoin="round"/></svg><h3>Snapchat</h3><p>Behind the scenes and same-day event stories for a younger Gulf audience.</p></div>
+<div class="pf rv"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M9 8l30 32M39 8L9 40" stroke="#E3A6FF" stroke-width="3.5" stroke-linecap="round"/></svg><h3>X</h3><p>Real-time launch news, announcements and quick market takes.</p></div>
+</div>
+</div></section>
+
+<style>
+#cv{padding:clamp(70px,10vw,130px) 0}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(30px,6vw,80px)}
+.list{list-style:none;margin:20px 0 0;padding:0}
+.list li{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
+.list li span{color:var(--mute);font-size:14px;text-align:right}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.chips span{border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:14px}
+@media(max-width:820px){.two{grid-template-columns:1fr}}
+</style>
+<section id="cv"><div class="wrap two">
+<div class="rv"><div class="kick">Skills</div><h3 style="font-size:clamp(26px,3vw,38px);font-weight:900">What I bring</h3>
+<div class="chips"><span>Marketing strategy</span><span>Content plans</span><span>Creative ideas</span><span>Scripts &amp; copy (AR/EN)</span><span>Shoot direction</span><span>Mobile videography</span><span>Video editing</span><span>Graphic design</span><span>AI video · Claude &amp; Art4PSI</span><span>Meta ads</span><span>Bayut &amp; Property Finder</span><span>Analytics &amp; reporting</span><span>Team leadership</span></div></div>
+<div class="rv"><div class="kick">Education</div><h3 style="font-size:clamp(26px,3vw,38px);font-weight:900">Where I learned</h3>
+<ul class="list"><li><b>BA Public Relations &amp; Advertising</b><span>Ain Shams University<br>2015 – 2019</span></li><li><b>Social Media Diploma</b><span>IMFND · 2019</span></li><li><b>Adobe Photoshop &amp; Illustrator</b><span>Professional courses · 2019</span></li></ul></div>
+</div></section>
 
 <style>
 #awards{padding:clamp(80px,12vw,150px) 0;background:var(--bg2);overflow:hidden}
@@ -325,20 +328,19 @@ if(!RM)document.querySelectorAll('.pf').forEach(c=>{c.addEventListener('pointerm
 
 /* particles portrait */
 const cv=document.getElementById('pcv'),ctx=cv.getContext('2d'),pimg=document.getElementById('pimg'),pc=document.getElementById('pc');
-let P=[],t0=0,assembled=false,heroP=0;
+let P=[],assembled=true,heroP=0;
 const src=new Image();src.src='img/me-p.png';
 src.onload=()=>{const w=src.width,h=src.height,o=document.createElement('canvas');o.width=w;o.height=h;const c2=o.getContext('2d');c2.drawImage(src,0,0);const d=c2.getImageData(0,0,w,h).data;
  for(let y=0;y<h;y+=2)for(let x=0;x<w;x+=2){const i=(y*w+x)*4;if(d[i+3]>120)P.push({tx:x/w,ty:y/h,sx:Math.random(),sy:Math.random()*1.4-.2,c:`rgb(${d[i]},${d[i+1]},${d[i+2]})`,dx:(Math.random()-.5),dy:-Math.random()-.2,r:Math.random()})}
- sizeC();if(RM){pimg.style.opacity=1;return}t0=performance.now();requestAnimationFrame(draw)};
+ sizeC();pimg.style.opacity=1;if(RM)return;running=false;onScroll()};
 function sizeC(){const r=pc.getBoundingClientRect(),dpr=Math.min(devicePixelRatio||1,2);cv.width=r.width*dpr;cv.height=r.height*dpr}
 addEventListener('resize',sizeC);
-function draw(now){const W=cv.width,H=cv.height,k=Math.min(1,(now-t0)/1900),e=1-Math.pow(1-k,3);
+function draw(){const W=cv.width,H=cv.height,e=1;
  ctx.clearRect(0,0,W,H);const s=Math.max(1.4,W/130);const p=heroP;
- if(k>=1&&!assembled){assembled=true;pimg.style.opacity=1}
  pimg.style.opacity=assembled?Math.max(0,1-p*2.4):0;
- if(!assembled||p>0.01){for(const q of P){const dis=Math.max(0,p*1.6-q.r*.6);let x=q.sx+(q.tx-q.sx)*e+q.dx*dis*.6,y=q.sy+(q.ty-q.sy)*e+q.dy*dis*.9;ctx.globalAlpha=Math.max(0,1-dis*1.2)*(assembled&&p<.02?0:1);ctx.fillStyle=q.c;ctx.fillRect(x*W,y*H,s,s)}}
- ctx.globalAlpha=1;if(heroP<1.2)requestAnimationFrame(draw);else running=false}
-let running=true;
+ if(!assembled||p>0.01){for(const q of P){const dis=Math.max(0,p*1.6-q.r*.6);let x=q.sx+(q.tx-q.sx)*e+q.dx*dis*.6,y=q.sy+(q.ty-q.sy)*e+q.dy*dis*.9;ctx.globalAlpha=Math.max(0,1-dis*1.2)*(p<.02?0:Math.min(1,p*8));ctx.fillStyle=q.c;ctx.fillRect(x*W,y*H,s,s)}}
+ ctx.globalAlpha=1;if(heroP>0.005&&heroP<1.2)requestAnimationFrame(draw);else running=false}
+let running=false;
 
 /* carousels */
 const CV=[];const absTop=el=>el.getBoundingClientRect().top+scrollY;
@@ -375,7 +377,7 @@ addEventListener('resize',()=>CV.forEach(render));
 
 /* scroll loop */
 function onScroll(){const y=scrollY,vh=innerHeight;nav.classList.toggle('s',y>40);
- heroP=Math.min(1.3,y/(vh*.8));if(!running&&heroP<1.2&&!RM&&P.length){running=true;requestAnimationFrame(draw)}
+ heroP=Math.min(1.3,y/(vh*.8));if(!running&&heroP<1.2&&!RM&&P.length){running=true;requestAnimationFrame(draw)}if(!RM)pimg.style.opacity=Math.max(0,1-heroP*2.4);if(heroP<=0.005)ctx.clearRect(0,0,cv.width,cv.height);
  const r=st.getBoundingClientRect(),pr=(vh*.85-r.top)/(r.height+vh*.2);const on=Math.floor(pr*words.length*1.1);words.forEach((w,i)=>w.classList.toggle('on',i<on));
  for(const c of CV){const rr=c.el.getBoundingClientRect();if(rr.top<vh&&rr.bottom>0){const p=Math.max(0,Math.min(c.items.length-1,-rr.top/110));if(Math.abs(p-c.pos)>.001){c.pos=p;layout(c)}}}}
 addEventListener('scroll',onScroll,{passive:true});onScroll();
